@@ -23,9 +23,9 @@ Part 2(Book dataset)
 ![](https://github.com/paul-gmz/ICP6/blob/master/documentation/6_2.PNG)
 * I have done a range search on this one. I selected price and name where price is greater than 6.00. then I sorted the result in descending order.
 ![](https://github.com/paul-gmz/ICP6/blob/master/documentation/7.PNG)
-* For this query, I have selected price, name and genre_s where genre_s is fantasy and also filtered with inStock is equal to true and sorted price in descending order.
+* For this query, I have selected author, inStock and price where author contains "George or "Issac" and also filtered with inStock is equal to true.
 ![](https://github.com/paul-gmz/ICP6/blob/master/documentation/8.PNG)
-* For this query, I have multiple filters. I have selected price, name and genre_s where genre_s is equal to fantasy, inStock = true and price is greater than 6.00
+* For this query, I have multiple filters. I have selected price, genre_s and inStock where genre_s is equal to fantasy, inStock = true and price is greater than 6.00
 ![](https://github.com/paul-gmz/ICP6/blob/master/documentation/9.PNG)
 * I have performed similar query as the top one but I performed a raw query with this `q=genre_s:fantasy&fq=inStock:true&fq=price:[6.00 TO *]&fl=price,genre_s,inStock`. 
 ![](https://github.com/paul-gmz/ICP6/blob/master/documentation/10.PNG) 
