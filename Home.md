@@ -27,7 +27,7 @@ Part 2(Book dataset)
 ![](https://github.com/paul-gmz/ICP6/blob/master/documentation/8.PNG)
 * For this query, I have multiple filters. I have selected price, name and genre_s where genre_s is equal to fantasy, inStock = true and price is greater than 6.00
 ![](https://github.com/paul-gmz/ICP6/blob/master/documentation/9.PNG)
-* I have performed similar query has the top one but I performed a raw query with this `q=price:[6.00 TO *] && genre_s:fantasy & fq=inStock:true`. 
+* I have performed similar query has the top one but I performed a raw query with this `q=genre_s:fantasy&fq=inStock:true&fq=price:[6.00 TO *]&fl=price,genre_s,inStock`. 
 ![](https://github.com/paul-gmz/ICP6/blob/master/documentation/10.PNG) 
 ## Limitation/Issues
 While working on this project, Cloudera VM seemed to stop working. All the services like hue, solr, ozzie did not respond. Eventually I had to create a new Cloudera VM instance to complete this project. 
