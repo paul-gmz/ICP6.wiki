@@ -11,7 +11,7 @@ Part 1(Film dataset)
 * For this query, I have selected directed_by and genre where genre contains "Action Film". Plus I also added a filter that only displays records that directed_by *Gary*. This show 2 records. One directed by Gary Lennon, other directed by Garry Jones.
 ![](https://github.com/paul-gmz/ICP6/blob/master/documentation/3_1.PNG)
 ![](https://github.com/paul-gmz/ICP6/blob/master/documentation/3_2.PNG)
-* For this one, I did a fuzzy search. I selected directed_by and genre where directed_by = Gary~. This gave me Garry, hari, marry, gary.
+* For this one, I did a fuzzy search. I selected directed_by and genre where directed_by = Gary~. This query produced Garry, hari, marry, gary.
 ![](https://github.com/paul-gmz/ICP6/blob/master/documentation/4.PNG)
 * For this one I did a fuzzy search along with an and operator. I selected directed_by and genre where directed_by = Gary~ and genre contains comedy.
 ![](https://github.com/paul-gmz/ICP6/blob/master/documentation/5.PNG)
