@@ -14,7 +14,7 @@ Part 1(Film dataset)
 * For this one, I did a fuzzy search. I selected directed_by and genre where directed_by = Gary~. This query produced Garry, hari, marry, gary.
 ![](https://github.com/paul-gmz/ICP6/blob/master/documentation/4.PNG)
 * For this one I did a fuzzy search along with an and operator. I selected directed_by and genre where directed_by = Gary~ and genre contains comedy. I did a raw query on this one `q=directed_by:Gary~&fq=genre:*comedy*&fl=directed_by,genre`
-![](https://github.com/paul-gmz/ICP6/blob/master/documentation/5.PNG)
+![](https://github.com/paul-gmz/ICP6/blob/master/documentation/11.PNG)
 
 
 Part 2(Book dataset) 
