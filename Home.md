@@ -1,6 +1,6 @@
 # ICP6 Solr & Lucene
 ## Introduction
-Solr is highly reliable, scalable and fault tolerant search and query platform. In this ICP, I created 2 collections by modifying the schema and uploaded the 2 different data-sets, film and book as well as performed query and search on these data-sets.
+Solr is highly reliable, scalable and fault tolerant search and query platform. In this ICP, I created 2 collections by modifying the schema and uploaded the 2 different data-sets, film and book, as well as performed query and search on these data-sets.
 ### Input & output
 
 Part 1(Film dataset)
