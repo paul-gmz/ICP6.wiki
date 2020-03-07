@@ -21,7 +21,7 @@ Part 2(Book dataset)
 * For this query, I have done a facet search on genre_s. It gave me the count of fantasy genre records which is 8 and scifi genre records which is 2.
 ![](https://github.com/paul-gmz/ICP6/blob/master/documentation/6_1.PNG)
 ![](https://github.com/paul-gmz/ICP6/blob/master/documentation/6_2.PNG)
-* I have done a range search one this one. I selected price and name where price is greater than 6.00. then I sorted the result in descending order.
+* I have done a range search on this one. I selected price and name where price is greater than 6.00. then I sorted the result in descending order.
 ![](https://github.com/paul-gmz/ICP6/blob/master/documentation/7.PNG)
 * For this query, I have selected price, name and genre_s where genre_s is fantasy and also filtered with inStock is equal to true and sorted price in descending order.
 ![](https://github.com/paul-gmz/ICP6/blob/master/documentation/8.PNG)
