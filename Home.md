@@ -14,7 +14,22 @@ Part 1(Film dataset)
 * For this one, I did a fuzzy search. I selected directed_by and genre where directed_by = Gary~. This gave me Garry, hari, marry, gary.
 ![](https://github.com/paul-gmz/ICP6/blob/master/documentation/4.PNG)
 * For this one I did a fuzzy search along with an and operator. I selected directed_by and genre where directed_by = Gary~ and genre contains comedy.
-![](https://github.com/paul-gmz/ICP6/blob/master/documentation/5.PNG) 
-## Limitation/Issues
-## References
+![](https://github.com/paul-gmz/ICP6/blob/master/documentation/5.PNG)
 
+
+Part 2(Book dataset) 
+* For this query, I have done a facet search on genre_s. It gave me the count of fantasy genre records which is 8 and scifi genre records which is 2.
+![](https://github.com/paul-gmz/ICP6/blob/master/documentation/6_1.PNG)
+![](https://github.com/paul-gmz/ICP6/blob/master/documentation/6_2.PNG)
+* I have done a range search one this one. I selected price and name where price is greater than 6.00. then I sorted the result in descending order.
+![](https://github.com/paul-gmz/ICP6/blob/master/documentation/7.PNG)
+* For this query, I have selected price, name and genre_s where genre_s is fantasy and also filtered with inStock is equal to true and sorted price in descending order.
+![](https://github.com/paul-gmz/ICP6/blob/master/documentation/8.PNG)
+* I have done fuzzy search on Game here. Filtered with inStock is equal to true. displayed price, name and genre_s.
+![](https://github.com/paul-gmz/ICP6/blob/master/documentation/9.PNG)
+* For this query, I have multiple filters. I have selected price, name and genre_s where genre_s is equal to fantasy, inStock = true and price is greater than 6.00
+![](https://github.com/paul-gmz/ICP6/blob/master/documentation/10.PNG) 
+## Limitation/Issues
+While working on this project, Cloudera VM seemed to stop working. All the services like hue, solr, ozzie did not respond. Eventually I had to create a new Cloudera VM instance to complete this project. 
+## References
+https://lucene.apache.org/solr/guide/6_6/common-query-parameters.html#CommonQueryParameters-ThesortParameter
