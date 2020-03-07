@@ -4,7 +4,7 @@ Solr is highly reliable, scalable and fault tolerant search and query platform. 
 ### Input & output
 
 Part 1(Film dataset)
-* I queried all the movies directed by "Gary Lennon" and only displayed directed_by, genre, name columns of the movie. Only 1 result came up.
+* I queried all the movies directed by "Gary Lennon" and only displayed directed_by, genre, name columns of the movie. There was only 1 record that matched the criteria.
 ![](https://github.com/paul-gmz/ICP6/blob/master/documentation/1.PNG)
 * For this query, I have selected genre, name, directed_by where genre contains Action Film and only showed first 5 records. I applied a wild card character (*) here.
 ![](https://github.com/paul-gmz/ICP6/blob/master/documentation/2.PNG) 
