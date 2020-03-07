@@ -25,9 +25,9 @@ Part 2(Book dataset)
 ![](https://github.com/paul-gmz/ICP6/blob/master/documentation/7.PNG)
 * For this query, I have selected price, name and genre_s where genre_s is fantasy and also filtered with inStock is equal to true and sorted price in descending order.
 ![](https://github.com/paul-gmz/ICP6/blob/master/documentation/8.PNG)
-* I have done fuzzy search on Game here. Filtered with inStock is equal to true. displayed price, name and genre_s.
-![](https://github.com/paul-gmz/ICP6/blob/master/documentation/9.PNG)
 * For this query, I have multiple filters. I have selected price, name and genre_s where genre_s is equal to fantasy, inStock = true and price is greater than 6.00
+![](https://github.com/paul-gmz/ICP6/blob/master/documentation/9.PNG)
+* I have performed similar query has the top one but I performed a raw query with this `q=price:[6.00 TO *] && genre_s:fantasy & fq=inStock:true`. 
 ![](https://github.com/paul-gmz/ICP6/blob/master/documentation/10.PNG) 
 ## Limitation/Issues
 While working on this project, Cloudera VM seemed to stop working. All the services like hue, solr, ozzie did not respond. Eventually I had to create a new Cloudera VM instance to complete this project. 
